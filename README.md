@@ -1,6 +1,6 @@
 # PadSight
 
-![PadSight。白い丸いゲームパッドと、その上に浮かぶスティックとボタンの入力を映す小さいパネル 2 枚](docs/hero.png)
+![PadSight。青い丸いゲームパッドと、その上に浮かぶスティックとボタンの入力を映す小さいパネル 2 枚](docs/hero.png)
 
 [English](README.en.md)
 

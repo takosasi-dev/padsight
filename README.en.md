@@ -1,6 +1,6 @@
 # PadSight
 
-![PadSight: a round white gamepad with two small floating panels showing stick and button input](docs/hero.png)
+![PadSight: a round blue gamepad with two small floating panels showing stick and button input](docs/hero.png)
 
 [日本語](README.md)
 
