@@ -1,5 +1,7 @@
 # PadSight
 
+![PadSight。白い丸いゲームパッドと、その上に浮かぶスティックとボタンの入力を映す小さいパネル 2 枚](docs/hero.png)
+
 [English](README.en.md)
 
 ゲームパッドの入力を、ゲームの画面の上に重ねた 4 枚の小さいパネルで見せる、Windows の常駐ソフトです。

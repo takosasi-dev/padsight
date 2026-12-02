@@ -1,5 +1,7 @@
 # PadSight
 
+![PadSight: a round white gamepad with two small floating panels showing stick and button input](docs/hero.png)
+
 [日本語](README.md)
 
 A Windows tray app that shows your gamepad input in four small panels overlaid on top of your game.
